@@ -1,0 +1,26 @@
+#Mon Oct 20 04:56:46 UTC 2025
+lib/com.ibm.ws.runtime.update_1.0.107.jar=399c03b0cec0d7c6c9eb073e17b82bde
+lib/com.ibm.ws.kernel.feature_1.0.107.jar=120483eed37dd4307d940f5f8193f5d6
+lib/com.ibm.ws.kernel.filemonitor_1.0.107.jar=c47c2e8d5f5ca68495268f2dccca5c5e
+lib/com.ibm.json4j_1.0.107.jar=691ca37d1174e0bfbabf59579e57826d
+lib/com.ibm.ws.org.eclipse.equinox.region_1.0.107.jar=150120b0b3605db6a26265c70ac21b6d
+lib/com.ibm.ws.crypto.passwordutil_1.0.107.jar=7f2c066f9f1e2016e3234e2a3240cd03
+lib/com.ibm.ws.event_1.0.107.jar=d7047baeaaaab5a754d0fe01b2c63378
+lib/com.ibm.ws.kernel.equinox.module_1.0.107.jar=fa3025f23bf5464ab3c82db38ee6168a
+lib/com.ibm.ws.config_1.0.107.jar=f8263855d2d8bf0f4d23c94ce1f68d5c
+lib/io.openliberty.checkpoint_1.0.107.jar=198d5295a3eee37a00845f9c63199728
+lib/platform/kernelCore-1.0.mf=90660dec1554802c331069c31ec18f3d
+lib/com.ibm.ws.org.apache.aries.jmx.core.whiteboard_1.0.107.jar=a94a3633192dde25485d416b2afc444e
+lib/com.ibm.ws.org.apache.felix.scr_1.0.107.jar=668e28cfe20f21f9d84004aa5cc33b73
+lib/com.ibm.ws.org.jboss.jandex_1.0.107.jar=da6bb1c33341bbbfec357e539d233b04
+lib/com.ibm.ws.jmx_1.0.107.jar=a96d75f48e0f389af0cdfa8eeb250dcc
+lib/com.ibm.ws.org.eclipse.equinox.coordinator_1.0.107.jar=86819bf39019e0f08e8913fb7a0874db
+lib/com.ibm.ws.org.objectweb.asm_1.0.107.jar=9478dd5b080ce77141cf6b6315ae5a08
+lib/com.ibm.ws.org.eclipse.equinox.metatype_1.0.107.jar=1d4d13af724b082dc1aebe7995638550
+lib/com.ibm.ws.org.apache.aries.jmx.api_1.0.107.jar=d876350b8df81c6b6cb35c8f0ac6046f
+lib/com.ibm.ws.org.apache.aries.util_1.0.107.jar=343d448cb9662c219bfdd7f200e0bb1b
+lib/com.ibm.ws.threading_1.1.107.jar=bc80bd0c0e56c2599695b9a9bb1a070d
+lib/org.eclipse.osgi_3.23.200.jar=dfeeadcd5800b37e801407560e649853
+lib/com.ibm.ws.diagnostics_1.0.107.jar=8e264b180218d5cd9ed22322b9eef682
+lib/com.ibm.ws.kernel.metatype.helper_1.0.107.jar=b9700b2ca50c3236c769926c4e4685fc
+lib/com.ibm.ws.kernel.service_1.3.107.jar=8c7d16c5c309bca7e2c911e3051858bb

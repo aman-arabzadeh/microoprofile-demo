@@ -1,0 +1,3 @@
+com\microprofile\demo\rest\client\model\Drink.class
+com\microprofile\demo\rest\client\api\CafeClient.class
+com\microprofile\demo\rest\client\cafeResource.class
